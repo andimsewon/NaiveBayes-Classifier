@@ -4,7 +4,7 @@
 
 **Machine learning foundations · Data Mining coursework, JBNU**
 
-A categorical Naive Bayes classifier implemented with Python's standard library. The code exposes the probability calculations directly: class priors, conditional counts, Laplace smoothing, and maximum-a-posteriori prediction.
+Categorical Naive Bayes using Python's standard library: class priors, feature counts, Laplace smoothing, and MAP prediction.
 
 ## Method
 
