@@ -73,7 +73,9 @@ def main():
     testFile = sys.argv[4]   # test file
     #train
     trainFeatures, trainRows = readCsv(trainFile)
-    labelCol = trainFeatures.index("LifestylePrediction") 
+    # 기존 과제 데이터의 열 이름은 유지하고, 다른 CSV는 마지막 열을 정답으로 사용합니다.
+    labelCol = (trainFeatures.index("LifestylePrediction")
+                if "LifestylePrediction" in trainFeatures else len(trainFeatures) - 1) 
     priors, featureCounts, labelCounts = trainNaiveBayes(trainRows, labelCol)
     # test 통해 검증
     testFeatures, testRows = readCsv(testFile)
